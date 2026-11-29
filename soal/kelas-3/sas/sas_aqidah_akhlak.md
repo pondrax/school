@@ -7,119 +7,119 @@
 ### A. Pilihan Ganda
 Pilihlah jawaban yang paling tepat!
 
-1. Sifat wajib Allah yang berarti Allah itu ada adalah ...
-   a. Qidam
-   b. Wujud <!--correct-->
-   c. Baqa'
-   d. Hayat
+1. Asmaul Husna adalah nama-nama Allah Swt. yang ...
+   a. dibuat oleh manusia
+   b. indah dan mulia <!--correct-->
+   c. hanya dimiliki malaikat
+   d. sama dengan nama makhluk
 
-2. Sifat wajib Allah yang berarti Allah Maha Terdahulu adalah ...
-   a. Qidam <!--correct-->
-   b. Baqa'
-   c. Wahdaniyah
-   d. Qudrat
+2. Allah memberi nikmat kepada makhluk-Nya tanpa mengharapkan balasan. Sikap ini menunjukkan Asmaul Husna ...
+   a. Al-'Alim
+   b. Al-Wahhab <!--correct-->
+   c. Al-Halim
+   d. As-Sami'
 
-3. Sifat wajib Allah yang berarti Allah Maha Kekal adalah ...
-   a. Wujud
-   b. Qidam
-   c. Baqa' <!--correct-->
-   d. Iradat
+3. Contoh sikap sabar dalam kehidupan sehari-hari yang mencerminkan Al-Halim adalah ...
+   a. memarahi teman yang melakukan kesalahan
+   b. tetap tenang ketika didahului teman <!--correct-->
+   c. membalas ejekan dengan ejekan
+   d. marah ketika dinasihati orang tua
 
-4. Sifat wajib Allah yang berarti Allah berbeda dengan makhluk-Nya adalah ...
-   a. Mukhalafatu lil hawaditsi <!--correct-->
-   b. Qiyamuhu binafsihi
-   c. Wahdaniyah
-   d. Sama'
+4. Nama Allah yang berarti Maha Pemberi Karunia adalah ...
+   a. Al-Wahhab <!--correct-->
+   b. Al-Halim
+   c. Al-Basir
+   d. Al-Quddus
 
-5. Jumlah sifat wajib bagi Allah yang wajib diketahui adalah ...
-   a. 10
-   b. 15
-   c. 20 <!--correct-->
-   d. 25
+5. Bentuk syukur dengan hati adalah ...
+   a. mengucapkan Alhamdulillah
+   b. menyadari bahwa nikmat berasal dari Allah <!--correct-->
+   c. memberi makan teman
+   d. berdiri ketika guru datang
 
-6. Arti dari kalimat tayyibah "Subhanallah" adalah ...
-   a. Allah Maha Besar
-   b. Maha Suci Allah <!--correct-->
-   c. Segala puji bagi Allah
-   d. Atas kehendak Allah
+6. Ketika mendapat nilai yang baik, sikap yang tepat adalah ...
+   a. menyombongkan diri di depan teman
+   b. bersyukur dan terus belajar dengan rajin <!--correct-->
+   c. memamerkan nilai agar dipuji
+   d. meremehkan teman yang nilainya rendah
 
-7. Arti dari kalimat tayyibah "Masyaallah" adalah ...
-   a. Allah Maha Mengetahui
-   b. Maha Suci Allah
-   c. Atas kehendak Allah <!--correct-->
-   d. Allah Maha Besar
+7. Contoh syukur dengan menggunakan anggota tubuh adalah ...
+   a. menggunakan kaki untuk berjalan ke masjid <!--correct-->
+   b. membiarkan tangan tidak digunakan sama sekali
+   c. menggunakan mata untuk mengejek teman
+   d. berbaring seharian tanpa berkegiatan
 
-8. Ketika melihat sesuatu yang menakjubkan, kita mengucapkan "Masyaallah" yang artinya ...
-   a. Segala puji bagi Allah
-   b. Atas kehendak Allah <!--correct-->
-   c. Aku memohon ampun kepada Allah
-   d. Tidak ada Tuhan selain Allah
+8. Berikut ini yang bukan merupakan bentuk syukur adalah ...
+   a. mengucapkan Alhamdulillah
+   b. bersedekah kepada yang membutuhkan
+   c. mengeluh dan membiarkan nikmat sia-sia <!--correct-->
+   d. berbakti kepada orang tua
 
-9. Arti dari kalimat tayyibah "Alhamdulillah" adalah ...
-   a. Allah Maha Besar
-   b. Maha Suci Allah
-   c. Segala puji bagi Allah <!--correct-->
-   d. Atas kehendak Allah
+9. Ketika orang tua sedang berbicara, sikap yang baik adalah ...
+   a. memotong pembicaraan mereka
+   b. mendengarkan dengan penuh hormat <!--correct-->
+   c. bermain sambil mendengarkan
+   d. berpaling ke arah lain
 
-10. Kalimat tayyibah "Insyaallah" diucapkan ketika berjanji, yang artinya ...
-   a. Jika Allah menghendaki <!--correct-->
-   b. Maha Suci Allah
-   c. Allah Maha Besar
-   d. Segala puji bagi Allah
+10. Saat guru menjelaskan pelajaran, perilaku yang baik adalah ...
+   a. berbicara dengan teman sebelah
+   b. memperhatikan dan tidak mengganggu kelas <!--correct-->
+   c. menggambar di buku catatan
+   d. berdiri dan keluar kelas
 
-11. Arti dari kalimat tayyibah "Allahu Akbar" adalah ...
-   a. Maha Suci Allah
-   b. Segala puji bagi Allah
-   c. Atas kehendak Allah
-   d. Allah Maha Besar <!--correct-->
+11. Ketika guru memberi tugas, sikap kita sebaiknya ...
+   a. menolak dan mengeluh
+   b. mengerjakan dengan sungguh-sungguh <!--correct-->
+   c. menunda sampai besok saja
+   d. menyuruh teman yang mengerjakan
 
-12. Perilaku berikut yang termasuk akhlak tercela adalah ...
-   a. Menolong teman yang kesusahan
-   b. Berbohong kepada orang tua <!--correct-->
-   c. Rajin belajar
-   d. Menghormati guru
+12. Ayah dari Nabi Ismail a.s. adalah ...
+   a. Nabi Adam a.s.
+   b. Nabi Ibrahim a.s. <!--correct-->
+   c. Nabi Musa a.s.
+   d. Nabi Isa a.s.
 
-13. Dampak dari perilaku kikir adalah ...
-   a. Disukai banyak teman
-   b. Memiliki banyak sahabat
-   c. Dijauhi oleh orang lain <!--correct-->
-   d. Mendapat pahala
+13. Ketika Nabi Ibrahim menyampaikan perintah Allah untuk menyembelihnya, Nabi Ismail menunjukkan sikap ...
+   a. menolak dan lari dari ayahnya
+   b. taat dan sabar menerima perintah Allah <!--correct-->
+   c. marah kepada ayahnya
+   d. meminta agar perintah dibatalkan
 
-14. Contoh akhlak terpuji dalam kehidupan sehari-hari adalah ...
-   a. Mengambil barang milik teman tanpa izin
-   b. Membagi makanan kepada teman <!--correct-->
-   c. Marah saat dinasihati
-   d. Enggan membantu orang lain
+14. Contoh sikap taat kepada orang tua dalam kebaikan adalah ...
+   a. menuruti perintah orang tua untuk berbohong
+   b. mengerjakan perintah orang tua yang baik <!--correct-->
+   c. membantah semua nasihat mereka
+   d. meninggalkan rumah tanpa izin
 
-15. Akibat dari perilaku serakah adalah ...
-   a. Hidup menjadi tenang
-   b. Disayang oleh semua orang
-   c. Tidak pernah merasa cukup dan merugikan diri sendiri <!--correct-->
-   d. Memiliki banyak teman
+15. Bersyukur berarti ...
+   a. mengeluh atas nikmat yang diterima
+   b. menyadari dan menggunakan nikmat Allah dengan baik <!--correct-->
+   c. menyimpan nikmat hanya untuk diri sendiri
+   d. meminta nikmat terus-menerus tanpa berhenti
 
 ### B. Benar atau Salah
 Tentukan apakah pernyataan berikut Benar (B) atau Salah (S)!
 
-1. Semua makhluk bergantung kepada Allah Swt. (___) <!--correct:B-->
-2. Bacaan takbir "Allahu Akbar" termasuk kalimat tayyibah. (___) <!--correct:B-->
-3. Bacaan "Subhanallah" termasuk kalimat tayyibah. (___) <!--correct:B-->
-4. Menjauhi akhlak tercela adalah perilaku yang penting bagi seorang muslim. (___) <!--correct:B-->
-5. Kikir termasuk perilaku akhlak tercela. (___) <!--correct:B-->
+1. Allah Swt. memberi karunia kepada hamba-Nya karena mengharapkan balasan dari mereka. (___) <!--correct:S-->
+2. Iman dan akal yang sehat termasuk nikmat rohani yang perlu disyukuri. (___) <!--correct:B-->
+3. Mengucapkan salam dan mencium tangan orang tua adalah bentuk hormat kepadanya. (___) <!--correct:B-->
+4. Nabi Ismail a.s. menolak perintah Allah yang disampaikan oleh ayahnya. (___) <!--correct:S-->
+5. Bertanya dengan sopan setelah guru selesai menjelaskan termasuk adab belajar yang baik. (___) <!--correct:B-->
 
 ### C. Menjodohkan
 Jodohkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!
 
-1. Sifat wajib Allah Baqa' → ... <!--correct:chooser:Maha Kekal-->
-2. Sifat wajib Allah Qiyamuhu Binafsihi → ... <!--correct:chooser:Berdiri Sendiri-->
-3. Sifat wajib Allah Al-'Alim → ... <!--correct:chooser:Maha Mengetahui-->
-4. Contoh perilaku nifak → ... <!--correct:chooser:Bermuka Dua-->
-5. Pengertian kufur nikmat → ... <!--correct:chooser:Tidak Mensyukuri Nikmat Allah-->
+1. Kisah yang menguji ketaatan Nabi Ismail a.s. → ... <!--correct:chooser:Perintah Penyembelihan-->
+2. Membantu pekerjaan rumah orang tua → ... <!--correct:chooser:Berbakti-->
+3. Menggunakan nikmat kesehatan untuk beribadah → ... <!--correct:chooser:Syukur Nikmat-->
+4. Meminta maaf dan mengakui kesalahan → ... <!--correct:chooser:Sopan Santun-->
+5. Putra Nabi Ibrahim a.s. → ... <!--correct:chooser:Nabi Ismail-->
 
 ### D. Isian Singkat
 Isilah dengan jawaban yang benar!
 
-1. Sifat wajib Allah yang berarti Allah Maha Esa adalah ... <!--correct:Wahdaniyah-->
-2. Sifat wajib Allah yang berarti Allah Maha Melihat adalah ... <!--correct:Basar-->
-3. Kalimat tayyibah "Subhanallah" dibaca saat melihat ... ciptaan Allah. <!--correct:keindahan-->
-4. Kalimat tayyibah "Allahu Akbar" dibaca saat mendengar suara ... <!--correct:azan-->
-5. Lawan dari akhlak terpuji adalah akhlak ... <!--correct:tercela-->
+1. Asmaul Husna yang diteladani dengan sikap tidak mudah marah adalah ... <!--correct:Al-Halim-->
+2. Cara bersyukur dengan tindakan, antara lain dengan ... <!--correct:bersedekah-->
+3. Ibu Nabi Ismail a.s. bernama ... <!--correct:Siti Hajar-->
+4. Bentuk syukur dengan lisan adalah mengucapkan ... <!--correct:Alhamdulillah-->
+5. Mata air yang diberikan Allah kepada Siti Hajar dan Nabi Ismail bernama ... <!--correct:Zamzam-->
