@@ -554,6 +554,25 @@
           { key: "bahasa_inggris", file: "kelas-3/sts/kisi_bahasa_inggris.md", emoji: "🌍", name: "Bahasa Inggris", desc: "Vocabulary, Food Preference, Reading" },
         ],
       },
+      {
+        id: "sas3",
+        label: "📙 SAS Ganjil (Akhir Semester)",
+        ext: ".docx",
+        meta: "Kisi-Kisi SAS Ganjil — MI Kelas III",
+        subjects: [
+          { key: "bahasa_indonesia", file: "kelas-3/sas/kisi_bahasa_indonesia_3.docx", emoji: "📖", name: "Bahasa Indonesia", desc: "Ide Pokok, Tanda Baca, Kosakata" },
+          { key: "bahasa_inggris", file: "kelas-3/sas/kisi_bahasa_inggris_3.docx", emoji: "🌍", name: "Bahasa Inggris", desc: "Food Preference, Does/Doesn't, Daily Meals" },
+          { key: "matematika", file: "kelas-3/sas/kisi_matematika_3.docx", emoji: "🔢", name: "Matematika", desc: "Bilangan Cacah, Penjumlahan, Pengukuran" },
+          { key: "ipas", file: "kelas-3/sas/kisi_ipas_3.docx", emoji: "🔬", name: "IPAS", desc: "Alat Indra, Keluarga, Siklus Hidup, Budaya" },
+          { key: "pancasila", file: "kelas-3/sas/kisi_pancasila_3.docx", emoji: "🇮🇩", name: "Pancasila", desc: "Sila Pancasila, Simbol, Aturan" },
+          { key: "aqidah_akhlak", file: "kelas-3/sas/kisi_aqidah_akhlak_3.docx", emoji: "🕌", name: "Aqidah Akhlak", desc: "Sifat Wajib Allah, Kalimat Tayyibah, Akhlak" },
+          { key: "fiqih", file: "kelas-3/sas/kisi_fiqih_3.docx", emoji: "🤲", name: "Fiqih", desc: "Puasa Ramadhan, Puasa Sunnah, Salat Jum'at" },
+          { key: "qurdits", file: "kelas-3/sas/kisi_qurdits_3.docx", emoji: "📗", name: "Al-Qur'an Hadits", desc: "Qolqolah, Al-Fatihah, Hadis Salat Berjamaah" },
+          { key: "bahasa_arab", file: "kelas-3/sas/kisi_bahasa_arab_3.docx", emoji: "🇸🇦", name: "Bahasa Arab", desc: "Mapel, Hewan, Penyakit" },
+          { key: "bahasa_jawa", file: "kelas-3/sas/kisi_bahasa_jawa_3.docx", emoji: "🎭", name: "Bahasa Jawa", desc: "Cerita, Geguritan, Cuaca dan Mangsa" },
+          { key: "ski", file: "kelas-3/sas/kisi_ski_3.docx", emoji: "🕌", name: "SKI", desc: "Masyarakat Arab, Kelahiran Nabi, Keteladanan" },
+        ],
+      },
     ];
 
     let selectedType = localStorage.getItem("kisiType") || KISI_TYPES[0].id;
@@ -569,7 +588,7 @@
     }
     function renderGrid() {
       const type = getType(selectedType);
-      const kelas = type.id === "sts3" ? "Kelas 3" : "Kelas 2";
+      const kelas = type.id === "sts3" || type.id === "sas3" ? "Kelas 3" : "Kelas 2";
       document.getElementById("hSub").textContent = kelas + " — " + type.label.replace(/^[^\s]+\s/, "");
       document.getElementById("pickerDesc").textContent = "Pilih mata pelajaran untuk melihat kisi-kisi";
       document.getElementById("grid").innerHTML = type.subjects.map(

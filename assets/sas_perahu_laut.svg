@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Perahu besar berlayar di laut dengan beberapa orang di dalamnya">
+  <rect width="320" height="180" fill="#dff3ff"/>
+  <rect y="110" width="320" height="70" fill="#4aa3c9"/>
+  <path d="M0 122 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#bfe6f5" stroke-width="4"/>
+  <path d="M0 150 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#bfe6f5" stroke-width="4"/>
+  <!-- perahu -->
+  <path d="M70 116 h180 l-26 34 h-128 z" fill="#9a6238"/>
+  <rect x="70" y="110" width="180" height="10" rx="4" fill="#b97b46"/>
+  <path d="M158 110 V28" stroke="#6b4a2f" stroke-width="6"/>
+  <path d="M164 32 q54 34 0 70 z" fill="#f7f7f2" stroke="#ccc" stroke-width="2"/>
+  <path d="M152 36 q-42 30 0 62 z" fill="#f2c14e" stroke="#ccc" stroke-width="2"/>
+  <!-- penumpang -->
+  <circle cx="112" cy="96" r="9" fill="#f2c49b"/>
+  <path d="M112 105 v11" stroke="#d4536b" stroke-width="12"/>
+  <circle cx="148" cy="96" r="9" fill="#e8b78d"/>
+  <path d="M148 105 v11" stroke="#4c8cc4" stroke-width="12"/>
+  <circle cx="186" cy="96" r="9" fill="#f2c49b"/>
+  <path d="M186 105 v11" stroke="#6faa5b" stroke-width="12"/>
+</svg>

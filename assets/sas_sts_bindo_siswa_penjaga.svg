@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Siswa mewawancarai penjaga perpustakaan">
+  <rect width="320" height="160" fill="#f4f1e8"/>
+  <rect y="128" width="320" height="32" fill="#d8c7a6"/>
+  <!-- rak buku -->
+  <rect x="206" y="16" width="100" height="110" fill="#a87c50"/>
+  <rect x="210" y="20" width="92" height="30" fill="#f6efdd"/>
+  <rect x="210" y="58" width="92" height="30" fill="#f6efdd"/>
+  <rect x="210" y="96" width="92" height="26" fill="#f6efdd"/>
+  <path d="M218 22 v26 M232 22 v26 M248 22 v26 M266 22 v26 M284 22 v26" stroke="#c25b5b" stroke-width="6"/>
+  <path d="M220 60 v26 M238 60 v26 M256 60 v26 M276 60 v26 M292 60 v26" stroke="#5b8bc2" stroke-width="6"/>
+  <!-- siswa -->
+  <circle cx="86" cy="58" r="14" fill="#f2c49b"/>
+  <path d="M86 72 v56" stroke="#4c8cc4" stroke-width="16" fill="none"/>
+  <rect x="66" y="80" width="18" height="24" rx="2" fill="#ffffff" stroke="#666" stroke-width="2"/>
+  <path d="M100 80 l18-8" stroke="#f2c49b" stroke-width="6" fill="none"/>
+  <!-- penjaga perpustakaan -->
+  <circle cx="160" cy="58" r="14" fill="#e8b78d"/>
+  <path d="M160 72 v56" stroke="#6faa5b" stroke-width="18" fill="none"/>
+  <rect x="142" y="84" width="16" height="22" rx="2" fill="#ffe6a8" stroke="#b99a5e" stroke-width="2"/>
+</svg>

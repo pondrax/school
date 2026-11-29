@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Buku matematika">
+  <rect width="240" height="180" fill="#eef4f8"/>
+  <rect x="52" y="24" width="136" height="132" rx="6" fill="#3f7fb5"/>
+  <rect x="52" y="24" width="14" height="132" rx="4" fill="#2e5f89"/>
+  <rect x="68" y="24" width="5" height="132" fill="#ffffff" opacity="0.5"/>
+  <text x="140" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#ffffff">MATEMATIKA</text>
+  <text x="140" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#ffd45e">+  ×  =</text>
+  <path d="M96 140 h88" stroke="#ffffff" stroke-width="3" opacity="0.7"/>
+</svg>

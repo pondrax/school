@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" role="img" aria-label="Kumpulan bilangan ribuan">
+  <defs>
+    <g id="cube">
+      <rect x="5" y="-5" width="32" height="32" fill="#f0b45f" stroke="#9c6320"/>
+      <rect width="32" height="32" fill="#ffd98a" stroke="#9c6320"/>
+      <path d="M0 0 5 -5 M32 0 37 -5 M32 32 37 27" stroke="#9c6320"/>
+    </g>
+    <g id="flat">
+      <rect width="32" height="32" fill="#8ecae6" stroke="#2d6f8a"/>
+      <path d="M16 0v32M0 16h32" stroke="#2d6f8a"/>
+    </g>
+    <g id="rod"><rect width="40" height="9" fill="#f1948a" stroke="#a63b3b"/></g>
+    <g id="unit"><rect width="10" height="10" fill="#a9d18e" stroke="#3f7a2e"/></g>
+  </defs>
+  <use href="#cube" x="40" y="25"/>
+  <use href="#cube" x="90" y="25"/>
+  <use href="#cube" x="140" y="25"/>
+  <use href="#flat" x="20" y="72"/>
+  <use href="#flat" x="58" y="72"/>
+  <use href="#flat" x="96" y="72"/>
+  <use href="#flat" x="134" y="72"/>
+  <use href="#flat" x="172" y="72"/>
+  <use href="#rod" x="50" y="112"/>
+  <use href="#rod" x="110" y="112"/>
+  <use href="#unit" x="20" y="140"/>
+  <use href="#unit" x="42" y="140"/>
+  <use href="#unit" x="64" y="140"/>
+  <use href="#unit" x="86" y="140"/>
+  <use href="#unit" x="108" y="140"/>
+  <use href="#unit" x="130" y="140"/>
+  <use href="#unit" x="152" y="140"/>
+  <use href="#unit" x="174" y="140"/>
+</svg>

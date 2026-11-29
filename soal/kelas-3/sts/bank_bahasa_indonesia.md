@@ -70,7 +70,8 @@ Pilihlah jawaban yang paling tepat!
     c. pembaca
     d. pendengar
 
-12. Gambar: seorang siswa memegang buku catatan sedang berbicara dengan petugas kebersihan sekolah. Narasumber yang tepat dari gambar tersebut adalah ... <!--correct:c-->
+12. Perhatikan gambar berikut! Narasumber yang tepat dari gambar tersebut adalah ... <!--correct:c-->
+    ![Siswa berbicara dengan petugas kebersihan](assets/sas_sts_bindo_siswa_petugas.svg)
     a. siswa yang memegang buku
     b. guru di kantor
     c. petugas kebersihan sekolah
@@ -182,7 +183,8 @@ Pilihlah jawaban yang paling tepat!
     c. pewawancara
     d. pendengar
 
-12. Gambar: seorang wartawan mewawancarai kepala sekolah di ruang kantor. Narasumber yang tepat dari gambar tersebut adalah ... <!--correct:d-->
+12. Perhatikan gambar berikut! Narasumber yang tepat dari gambar tersebut adalah ... <!--correct:d-->
+    ![Wartawan mewawancarai kepala sekolah](assets/sas_sts_bindo_wartawan_kepsek.svg)
     a. wartawan
     b. guru kelas
     c. siswa
@@ -294,7 +296,8 @@ Pilihlah jawaban yang paling tepat!
     c. reporter
     d. narasumber
 
-12. Gambar: seorang siswa mewawancarai penjaga perpustakaan. Narasumber yang tepat dari gambar tersebut adalah ... <!--correct:c-->
+12. Perhatikan gambar berikut! Narasumber yang tepat dari gambar tersebut adalah ... <!--correct:c-->
+    ![Siswa mewawancarai penjaga perpustakaan](assets/sas_sts_bindo_siswa_penjaga.svg)
     a. siswa
     b. guru
     c. penjaga perpustakaan

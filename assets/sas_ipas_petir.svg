@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Anak menutup telinga saat petir">
+  <rect width="320" height="180" fill="#dbe8f5"/>
+  <rect y="120" width="320" height="60" fill="#b6d69c"/>
+  <g fill="#8494a8">
+    <circle cx="230" cy="42" r="24"/>
+    <circle cx="264" cy="48" r="20"/>
+    <circle cx="202" cy="52" r="18"/>
+    <rect x="202" y="42" width="78" height="24" rx="12"/>
+  </g>
+  <path d="M246 64 l-14 26 h12 l-8 22 26-30 h-13 l10-18 z" fill="#ffd45e" stroke="#c99018"/>
+  <path d="M212 78 l-6 14 M280 78 l-6 14 M228 84 l-6 14" stroke="#7aa7cc" stroke-width="3"/>
+  <circle cx="105" cy="76" r="16" fill="#f2c49b"/>
+  <path d="M89 74 q4-20 18-18 q14 2 16 18" fill="#54402f"/>
+  <circle cx="100" cy="76" r="1.6" fill="#42332a"/>
+  <circle cx="110" cy="76" r="1.6" fill="#42332a"/>
+  <path d="M105 92 v38" stroke="#4c8cc4" stroke-width="18"/>
+  <path d="M96 98 L82 79 M114 98 L128 79" stroke="#f2c49b" stroke-width="8"/>
+  <circle cx="87" cy="76" r="7" fill="#f2c49b"/>
+  <circle cx="123" cy="76" r="7" fill="#f2c49b"/>
+  <path d="M105 130 L94 152 M105 130 L116 152" stroke="#3c4a63" stroke-width="9"/>
+</svg>

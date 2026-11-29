@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Plate of fried rice">
+  <rect width="200" height="150" fill="#eef4f8"/>
+  <ellipse cx="100" cy="132" rx="72" ry="9" fill="#d5d8dc"/>
+  <ellipse cx="100" cy="88" rx="76" ry="46" fill="#dce6ee"/>
+  <ellipse cx="100" cy="86" rx="62" ry="36" fill="#fffdf6"/>
+  <path d="M48 84 q12-42 52-40 q40 2 52 40 q-52 20 -104 0 Z" fill="#e9c98f"/>
+  <path d="M58 80 q10-30 42-30 q32 0 42 30 q-42 14 -84 0 Z" fill="#f7e4b8"/>
+  <g fill="#d9a441">
+    <circle cx="76" cy="70" r="3"/><circle cx="96" cy="60" r="3"/><circle cx="118" cy="70" r="3"/>
+    <circle cx="86" cy="82" r="3"/><circle cx="108" cy="80" r="3"/><circle cx="128" cy="84" r="3"/>
+  </g>
+  <g fill="#6fa94b">
+    <circle cx="82" cy="76" r="3"/><circle cx="104" cy="68" r="3"/><circle cx="122" cy="78" r="3"/>
+  </g>
+  <circle cx="100" cy="54" r="11" fill="#fff"/> <circle cx="100" cy="54" r="5" fill="#f5c542"/>
+</svg>

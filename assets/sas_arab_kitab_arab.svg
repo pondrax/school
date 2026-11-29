@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Buku pelajaran Bahasa Arab">
+  <rect width="240" height="180" fill="#eef4f8"/>
+  <rect x="52" y="24" width="136" height="132" rx="6" fill="#2f8f77"/>
+  <rect x="52" y="24" width="14" height="132" rx="4" fill="#1f6d5b"/>
+  <rect x="68" y="24" width="5" height="132" fill="#ffffff" opacity="0.5"/>
+  <text x="140" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#ffffff" font-weight="bold">ARAB</text>
+  <path d="M96 92 h88 l-14 18 h-60 Z" fill="#ffd45e"/>
+  <path d="M100 128 l12-12 l12 12 l12-12 l12 12 l12-12 l12 12" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.8"/>
+</svg>
