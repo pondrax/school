@@ -401,6 +401,10 @@
       pointer-events: none;
     }
 
+    .m-conn.submitted .m-row {
+      pointer-events: none;
+    }
+
     .q-num {
       font-size: 0.73rem;
       font-weight: 700;
@@ -1475,13 +1479,7 @@
       saveState();
     }
     const _mColors = ['#3b82f6', '#ef4444', '#22c55e', '#f59e0b', '#8b5cf6', '#ec4899', '#14b8a6', '#a855f7'];
-    function _mc() {
-      document.querySelectorAll('.m-row-q,.m-row-a').forEach(el => {
-        el.style.borderColor = ''; el.style.background = '';
-      });
-      document.querySelectorAll('.m-row-q').forEach(el => {
-        if (!ans[el.dataset.q]) el.style.borderColor = 'var(--t3)';
-      });
+    function _mDrawLines(graded) {
       const svg = document.querySelector('.m-svg'), conn = document.querySelector('.m-conn');
       if (!svg || !conn) return;
       const cr = conn.getBoundingClientRect();
@@ -1491,26 +1489,41 @@
       svg.style.height = cr.height + 'px';
       svg.querySelectorAll('path:not(.m-preview)').forEach(p => p.remove());
       const preview = svg.querySelector('.m-preview');
+      const rRows = [...document.querySelectorAll('.m-row-a')];
       document.querySelectorAll('.m-row-q').forEach(el => {
         const qid = el.dataset.q, txt = ans[qid];
         if (!txt) return;
-        const rEl = document.querySelector(`.m-row-a[data-text="${txt}"]`);
+        const rEl = rRows.find(r => r.dataset.text === txt);
         if (!rEl) return;
-        const ri = [...document.querySelectorAll('.m-row-a')].indexOf(rEl);
+        const q = curQ.find(item => "q" + item.displayNum === qid);
         const lr = el.getBoundingClientRect(), rr = rEl.getBoundingClientRect();
         const x1 = lr.right - cr.left, y1 = lr.top + lr.height / 2 - cr.top;
         const x2 = rr.left - cr.left, y2 = rr.top + rr.height / 2 - cr.top;
         const cx = (x1 + x2) / 2;
-        const c = _mColors[ri % _mColors.length];
+        const c = graded
+          ? (q && q.correct && txt.toLowerCase() === q.correct.toLowerCase() ? 'var(--ok)' : 'var(--err)')
+          : _mColors[rRows.indexOf(rEl) % _mColors.length];
         const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
         p.setAttribute('d', `M${x1},${y1} C${cx},${y1} ${cx},${y2} ${x2},${y2}`);
         p.setAttribute('stroke', c); p.setAttribute('stroke-width', '3');
         p.setAttribute('fill', 'none'); p.setAttribute('stroke-linecap', 'round');
         p.setAttribute('stroke-linejoin', 'round'); p.setAttribute('opacity', '0.85');
         svg.insertBefore(p, preview);
-        el.style.borderColor = c; el.style.background = c + '15';
-        rEl.style.borderColor = c; rEl.style.background = c + '15';
+        if (!graded) {
+          el.style.borderColor = c; el.style.background = c + '15';
+          rEl.style.borderColor = c; rEl.style.background = c + '15';
+        }
       });
+    }
+    function _mc() {
+      if (document.querySelector('.m-conn.submitted')) return;
+      document.querySelectorAll('.m-row-q,.m-row-a').forEach(el => {
+        el.style.borderColor = ''; el.style.background = '';
+      });
+      document.querySelectorAll('.m-row-q').forEach(el => {
+        if (!ans[el.dataset.q]) el.style.borderColor = 'var(--t3)';
+      });
+      _mDrawLines(false);
     }
     function mL(el) {
       document.querySelectorAll('.m-row-q.sel').forEach(e => e.classList.remove('sel'));
@@ -1586,25 +1599,23 @@
 
         if (q.type === "match") {
           gradableTotal++;
-          if (!userAns) {
-            const lRow = document.querySelector(`.m-row[data-q="${qid}"]`);
-            if (lRow) lRow.style.borderColor = 'var(--err)';
-            if (correctAns) {
-              const rRow = document.querySelector(`.m-row[data-text="${correctAns}"]`);
-              if (rRow) rRow.style.borderColor = 'var(--ok)';
-            }
-          } else if (correctAns && userAns.toLowerCase() === correctAns.toLowerCase()) {
+          const lRow = document.querySelector(`.m-row[data-q="${qid}"]`);
+          const rRows = [...document.querySelectorAll('.m-row-a')];
+          const rRowCorrect = correctAns ? rRows.find(r => r.dataset.text === correctAns) : null;
+          if (rRowCorrect) { rRowCorrect.style.borderColor = 'var(--ok)'; rRowCorrect.style.background = 'var(--okbg)'; }
+          if (!lRow) return;
+          const isCorrect = userAns && correctAns && userAns.toLowerCase() === correctAns.toLowerCase();
+          if (isCorrect) {
             scorePoints++;
-            const lRow = document.querySelector(`.m-row[data-q="${qid}"]`);
-            if (lRow) lRow.style.borderColor = 'var(--ok)';
-            const rRow = document.querySelector(`.m-row[data-text="${correctAns}"]`);
-            if (rRow) rRow.style.borderColor = 'var(--ok)';
-          } else if (correctAns) {
-            const lRow = document.querySelector(`.m-row[data-q="${qid}"]`);
-            if (lRow) lRow.style.borderColor = 'var(--err)';
-            const rRow = document.querySelector(`.m-row[data-text="${correctAns}"]`);
-            if (rRow) rRow.style.borderColor = 'var(--ok)';
+            lRow.style.borderColor = 'var(--ok)';
+            lRow.style.background = 'var(--okbg)';
+          } else {
+            lRow.style.borderColor = 'var(--err)';
+            lRow.style.background = 'var(--errbg)';
           }
+          if (!userAns) addRowBadge(lRow, 'incorrect-badge', 'Tidak Dijawab');
+          else if (isCorrect) addRowBadge(lRow, 'correct-badge', '✓ Benar');
+          else addRowBadge(lRow, 'incorrect-badge', '✗ Salah');
           return;
         }
 
@@ -1651,6 +1662,8 @@
         gradableTotal > 0
           ? Math.round((scorePoints / gradableTotal) * 100)
           : 0;
+      document.querySelectorAll('.m-conn').forEach(c => c.classList.add('submitted'));
+      _mDrawLines(true);
       document.getElementById("rScore").textContent = finalScore;
       document.getElementById("rDetail").innerHTML = `
     Skor: <strong>${finalScore}</strong><br>
@@ -1672,6 +1685,12 @@
       b.className = cls;
       b.textContent = text;
       card.querySelector(".q-num").appendChild(b);
+    }
+    function addRowBadge(row, cls, text) {
+      const b = document.createElement("span");
+      b.className = cls;
+      b.textContent = text;
+      row.appendChild(b);
     }
     function addCorrectLabel(card, val) {
       const lbls = { a: "A", b: "B", c: "C", d: "D", B: "Benar", S: "Salah" };
